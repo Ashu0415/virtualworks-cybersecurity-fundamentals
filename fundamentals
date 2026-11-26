@@ -1,0 +1,58 @@
+# Cybersecurity Fundamentals — VirtualWorks Task 1
+
+**Internship:** Ethical Hacking (VirtualWorks)  
+**Task ID:** `task1`  
+**Topic:** Cybersecurity Fundamentals
+
+---
+
+## 1. Core Principles of Cybersecurity & Ethical Hacking
+
+- **Defense-in-Depth:** Using multiple layers of security controls (network, host, application, identity, and policy) so a single failure does not expose critical assets.
+- **Least Privilege:** Granting users, processes, and systems only the minimum access permissions required to perform their tasks.
+- **Authorization & Ethics:** Ethical hacking requires explicit permission from the asset owner, clear scope boundaries, and responsible disclosure of vulnerabilities rather than unauthorized exploitation or harm.
+- **Risk Management:** Prioritizing remediation based on likelihood and potential impact to systems, operations, and data.
+
+### Phases of Ethical Hacking
+1. **Reconnaissance:** Gathering publicly available information about a target (domains, IP ranges, technologies, public exposure).
+2. **Scanning & Enumeration:** Identifying live hosts, open ports, running services, and potential weaknesses.
+3. **Gaining Access:** Testing identified vulnerabilities in an authorized lab or scope to evaluate exploitability.
+4. **Maintaining Access:** Assessing persistence mechanisms to understand how long an attacker could remain undetected.
+5. **Analysis, Reporting & Remediation:** Documenting findings, risk ratings, and actionable fixes so defenders can patch flaws.
+
+---
+
+## 2. Types of Hackers
+
+| Hacker Type | Authorization | Primary Intent | Typical Focus |
+| :--- | :--- | :--- | :--- |
+| **White Hat** | Authorized | Defensive & educational | Finding vulnerabilities legally, hardening systems, running penetration tests |
+| **Black Hat** | Unauthorized | Malicious / financial / disruptive | Stealing data, deploying ransomware, hijacking accounts or infrastructure |
+| **Grey Hat** | Unauthorized | Mixed / non-malicious | Probing systems without prior approval, often alerting owners or disclosing flaws |
+
+---
+
+## 3. The CIA Triad
+
+- **Confidentiality:** Ensures sensitive information is accessible only to authorized individuals or systems.
+  - *Controls:* Strong authentication, role-based access control (RBAC), and encryption (such as TLS in transit and AES at rest).
+- **Integrity:** Ensures data and system configurations remain accurate, complete, and untampered with.
+  - *Controls:* Cryptographic hashes, digital signatures, file integrity monitoring, and strict write permissions.
+- **Availability:** Ensures systems, networks, and authorized data remain accessible when needed.
+  - *Controls:* Regular tested backups, redundant infrastructure, failover setups, and DDoS mitigation.
+
+---
+
+## 4. Common Threats & System Impact
+
+### Malware
+Malicious software—including viruses, worms, trojans, and spyware—designed to infiltrate and compromise systems.
+- **System Impact:** Corrupts or deletes files, steals credentials or session data, opens unauthorized backdoors, slows system performance, or spreads across connected networks.
+
+### Phishing
+Social engineering attacks using deceptive emails, messages, voice calls, or spoofed login pages to trick users into sharing sensitive information or clicking malicious links.
+- **System Impact:** Leads to credential theft, account takeover, unauthorized access to internal tools or cloud resources, and initial footholds for further attacks.
+
+### Ransomware
+Malicious software that encrypts files or locks systems and demands ransom payment (usually cryptocurrency) for decryption or to prevent data leaks.
+- **System Impact:** Halts business or academic operations, makes critical files inaccessible, risks permanent data loss if backups are missing or compromised, and causes costly downtime and recovery efforts.
